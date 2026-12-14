@@ -1,0 +1,21 @@
+{
+  "name": "krmangalam-clone",
+  "version": "1.0.0",
+  "description": "High-fidelity, responsive clone of K.R. Mangalam University official website",
+  "main": "index.html",
+  "scripts": {
+    "build": "node build-sections.js",
+    "start": "npx serve -s . -l 3000",
+    "dev": "npx serve -s . -l 3000",
+    "serve": "python3 -m http.server 3000"
+  },
+  "keywords": [
+    "krmu",
+    "university",
+    "education",
+    "website-clone"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+

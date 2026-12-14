@@ -1,0 +1,30 @@
+/* ============================================================ */
+/* BASE & DESIGN SYSTEM VARIABLES                               */
+/* ============================================================ */
+:root {
+  --font-poppins: "Poppins", sans-serif;
+  --font-playfair-display: "Playfair Display", serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  --font-host-grotesk: "Host Grotesk", sans-serif;
+  --font-raleway: "Raleway", sans-serif;
+  --font-body: "Poppins", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --brand-gold: #d4af37;
+  --brand-crimson: #cb000d;
+  --brand-blue: #0055a4;
+  --brand-dark: #04101A;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar for clean carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
